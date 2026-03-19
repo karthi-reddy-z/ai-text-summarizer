@@ -1,32 +1,30 @@
 # 🧠 AI Text Summarizer CLI
 
-A simple command-line tool that converts unstructured text into a structured summary using an LLM API.
+A simple command-line tool that converts unstructured text into a structured summary using an LLM API (Cohere).
 
 ---
 
 ## 🚀 Features
 
-* Accepts input via:
-
-  * Direct text argument
-  * File path
-  * Standard input (stdin)
-* Generates:
-
-  * One-sentence summary
-  * Three key points
-  * Sentiment (Positive / Neutral / Negative)
-* Clean, readable terminal output
-* Graceful error handling
+- Accepts input via:
+  - Direct text argument
+  - File path
+  - Standard input (stdin)
+- Generates:
+  - One-sentence summary
+  - Three key points
+  - Sentiment (Positive / Neutral / Negative)
+- Clean, readable terminal output
+- Graceful error handling for empty inputs, invalid files, or API errors
 
 ---
 
 ## 🛠️ Setup
 
-### 1. Clone the repository
+1. Clone the repository:
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/karthi-reddy-z/ai-text-summarizer.git
 cd ai-text-summarizer
 ```
 
@@ -59,7 +57,7 @@ node index.js "AI is transforming industries by automating tasks and improving e
 ### 2. File input
 
 ```bash
-node index.js sample.txt
+node index.js test.txt
 ```
 
 ---
@@ -69,19 +67,19 @@ node index.js sample.txt
 **Windows (CMD):**
 
 ```bash
-type sample.txt | node index.js
+type test.txt | node index.js
 ```
 
 **PowerShell:**
 
 ```powershell
-Get-Content sample.txt | node index.js
+Get-Content test.txt | node index.js
 ```
 
 **macOS/Linux:**
 
 ```bash
-cat sample.txt | node index.js
+cat test.txt | node index.js
 ```
 
 ---
@@ -103,8 +101,16 @@ Sentiment:
 POSITIVE
 ```
 
----
+## ✅ Output Screenshot
 
+<img src="https://img.sanishtech.com/u/cb823f4ff74c3496aedd0fb87ae8c822.png" 
+     alt="Screenshot 2026-03-19 234554" 
+     loading="lazy" 
+     style="max-width:100%;height:auto;">
+
+```
+
+```
 ## 🤖 LLM Used
 
 This project uses the **Cohere API** for text generation.
